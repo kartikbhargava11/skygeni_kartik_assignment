@@ -1,0 +1,12 @@
+Segment,Metric,Z-Score
+Inbound,is_won,-3.033426652866303
+Outbound,is_won,-1.3792273803765567
+Partner,is_won,-0.2719744481109993
+Referral,is_won,3.403670404798739
+Inbound,sales_cycle_days,2.449927290357433
+Outbound,sales_cycle_days,1.5262562900259211
+Partner,sales_cycle_days,1.9946368047566403
+Referral,sales_cycle_days,1.5236363787363347
+Core,deal_amount,1.6579749531051917
+Enterprise,deal_amount,1.3672411475286472
+Pro,deal_amount,-0.3927109901373971
